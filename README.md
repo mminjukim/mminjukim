@@ -1,7 +1,7 @@
 ## Contact
 
-[Blog/ mminjukim.pages.dev](https://mminjukim.pages.dev)  
-[Email/ mminju.km@gmail.com](mailto:mminju.km@gmail.com)
+[(Blog) mminjukim.pages.dev](https://mminjukim.pages.dev)  
+[(Email) mminju.km@gmail.com](mailto:mminju.km@gmail.com)
 
 ## Skills
 
@@ -46,7 +46,7 @@
 - **KUSITMS** 한국대학생IT경영학회 | 32nd   
   <sub>Backend Developer (2025.08 - 2025.12)</sub>
 
-- **한이음** 드림업 프로젝트 | 2026
+- **한이음** 드림업 프로젝트 | 2026  
   <sub>(2025.04 - 2025.10)</sub>
 
 - **LG Aimers** | 9th   
